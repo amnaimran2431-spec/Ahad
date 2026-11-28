@@ -1,0 +1,6 @@
+{
+  "name": "Zeenat Car Detailing",
+  "description": "Luxury automotive detailing, ceramic coating, paint protection film (PPF), paint correction, and bespoke interior care in Lahore, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
